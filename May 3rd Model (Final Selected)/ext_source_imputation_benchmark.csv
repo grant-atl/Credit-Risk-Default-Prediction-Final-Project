@@ -1,0 +1,2 @@
+status,method,train_known_rows,train_missing_rows,validation_missing_rows,frozen_test_missing_rows,imputer_features
+ok,lightgbm_regression,80463,104043,34712,34623,4572

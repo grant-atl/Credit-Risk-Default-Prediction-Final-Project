@@ -1,0 +1,15 @@
+metric,value
+runtime_seconds,14258.141
+rows,307511
+matrix_columns,4609
+model_feature_count,2701
+selected_model,xgboost__benchmark
+feature_set,all_relational
+seed,42
+is_sample,False
+tuner,optuna
+calibration,platt
+ext_source_imputation,True
+fairness_mitigation,none
+shap_sample_size,0
+terminal_log_path,
