@@ -1,0 +1,62 @@
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+
+# Raw Home Credit / Kaggle data
+/application_train.csv
+/application_test.csv
+/bureau.csv
+/bureau_balance.csv
+/previous_application.csv
+/POS_CASH_balance.csv
+/installments_payments.csv
+/credit_card_balance.csv
+/sample_submission.csv
+/HomeCredit_columns_description.csv
+/data/
+/home_credit_data/
+
+# Notebooks are intentionally left out of the public repo.
+*.ipynb
+.ipynb_checkpoints/
+home_credit_project/notebooks/
+
+# Generated model artifacts and large ML outputs
+/home_credit_project/results/
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.feather
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.model
+*.cbm
+
+# Logs / temp files
+*.log
+*.tmp
+*.bak
