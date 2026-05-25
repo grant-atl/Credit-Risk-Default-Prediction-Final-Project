@@ -1,0 +1,4 @@
+model,split,calibration_method,run_id,raw_brier,calibrated_brier,raw_ece,calibrated_ece,run_started_at,seed,feature_set,sample_rows,is_sample
+xgboost__benchmark,train,platt,f7523ab4-a0c0-44d9-b3f5-b11cf8a9126b,0.05992160990271135,0.05993184683723874,0.014295913282169687,0.014397845489916747,2026-05-03 19:58:23,42,all_relational,,False
+xgboost__benchmark,validation,platt,f7523ab4-a0c0-44d9-b3f5-b11cf8a9126b,0.06510235958856896,0.06510196634155163,0.0005177179730015519,0.0006704264726050788,2026-05-03 19:58:23,42,all_relational,,False
+xgboost__benchmark,frozen_test,platt,f7523ab4-a0c0-44d9-b3f5-b11cf8a9126b,0.06499708754584628,0.064996764949598,0.0031485993224012413,0.003369272696527305,2026-05-03 19:58:23,42,all_relational,,False
